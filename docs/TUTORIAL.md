@@ -26,19 +26,15 @@
 ## 2. 下载与解压
 
 1. 打开仓库的 [Releases 页面](https://github.com/silver-detective-2026/silver-palace-channel-switcher/releases/latest)。
-2. 找到 `v1.0.0`，下载除源码包以外的**全部运行包分卷**，文件名类似：
-   - `SilverSwitch-Windows-v1.0.0.7z.001`
-   - `SilverSwitch-Windows-v1.0.0.7z.002`
-   - ……
-   分卷数量以 Release 页面显示为准，缺一卷都无法解压。
-3. 可选：下载 Release 里的 `SHA256SUMS.txt`，验证分卷完整性。PowerShell 中在下载目录执行：
+2. 找到 `v1.0.0`，在 Assets 中下载**唯一的完整运行包** `SilverSwitch-Windows-v1.0.0.7z`（约 1.5 GB）。GitHub 自动生成的 `Source code (zip)` 和 `Source code (tar.gz)` 是仓库源码，不是运行包。
+3. 可选：在 Release 说明中查看 SHA-256，并在 PowerShell 中核对下载文件：
 
    ```powershell
-   Get-FileHash .\SilverSwitch-Windows-v1.0.0.7z.* -Algorithm SHA256
+   Get-FileHash .\SilverSwitch-Windows-v1.0.0.7z -Algorithm SHA256
    ```
 
-   将结果与 `SHA256SUMS.txt` 对应行比较，必须完全一致。
-4. 安装 [7-Zip](https://www.7-zip.org/)（免费开源）。选中 `.7z.001`，右键 → 7-Zip → 提取到当前位置。**不要**对每个分卷分别解压，只需打开 `.001`。
+   将结果与 Release 说明中的值比较，必须完全一致。
+4. 安装 [7-Zip](https://www.7-zip.org/)（免费开源）。选中 `.7z` 文件，右键 → 7-Zip → 提取到当前位置。
 5. 解压后应看到 `SilverSwitch\SilverSwitch.exe`。如果 Windows 下载保护提示文件来自网络，可在文件属性中按需选择“解除锁定”；不确定来源时不要运行。
 
 > GitHub 仓库页面只包含源码、教程和清单。2 GiB 的完整运行包只能放在 Release 附件，不能直接放在 Git 仓库文件里。

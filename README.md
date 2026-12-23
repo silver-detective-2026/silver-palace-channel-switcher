@@ -13,7 +13,7 @@
 
 👉 [打开最新 Release](https://github.com/silver-detective-2026/silver-palace-channel-switcher/releases/latest)
 
-- 由于 GitHub Release 单文件上限为 2 GiB，完整包拆成了 `SilverSwitch-Windows-v1.0.0.7z.001`、`.002` 等分卷。**把所有分卷下载到同一文件夹**，再用 [7-Zip](https://www.7-zip.org/) 打开 `.7z.001` 解压。
+- Release 只提供 **一个完整运行包**：`SilverSwitch-Windows-v1.0.0.7z`（约 1.5 GB）。用 [7-Zip](https://www.7-zip.org/) 解压即可，包内已包含教程、源码和说明。
 - 释放出 `SilverSwitch\SilverSwitch.exe`。首次运行前请完全退出《白银之城》游戏、官服启动器和 B 服启动器。
 - 本仓库不提交大型二进制文件；运行所需的数据文件只随 Release 附件分发。
 - 若 Windows 提示“未知发布者”，这是未购买代码签名的本地工具。请核对 Release 中的 SHA-256，确认来源后再决定是否以管理员身份运行。
@@ -22,7 +22,7 @@
 
 ## 快速开始
 
-1. 退出游戏与所有启动器，解压 Release 分卷。
+1. 退出游戏与所有启动器，解压 Release 压缩包。
 2. 双击 `SilverSwitch.exe`，在 Windows UAC 提示中选择允许。
 3. 界面会自动检测游戏目录与当前渠道（`官服` 或 `B服`）。
 4. 点击“切换到 B 服”或“切换到官服”，阅读确认提示并等待完成。
