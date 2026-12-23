@@ -1,0 +1,1177 @@
+﻿[
+    {
+        "Status":  "SAME",
+        "Length":  253,
+        "Rel":  "ReadMe.txt"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  318328,
+        "Rel":  "SilverPalaceClient.exe"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  695026,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\chrome_100_percent.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1094579,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\chrome_200_percent.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1359872,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\chrome_elf.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  4916840,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\d3dcompiler_47.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  20807168,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\dxcompiler.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1508472,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\dxil.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  10468208,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\icudtl.dat"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  239980032,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\libcef.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  525824,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\libEGL.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  8948736,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\libGLESv2.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  8683856,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\resources.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  313526,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\snapshot_blob.bin"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  665981,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\v8_context_snapshot.bin"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  5561856,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\vk_swiftshader.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  920064,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\vulkan-1.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  538998,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\af.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  866444,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\am.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  953918,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ar.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  987762,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\bg.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1269605,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\bn.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  612377,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ca.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  622919,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\cs.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  567958,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\da.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  609935,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\de.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1080416,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\el.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  492124,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\en-GB.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  497015,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\en-US.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  598355,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\es-419.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  596806,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\es.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  544221,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\et.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  879421,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\fa.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  552657,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\fi.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  624599,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\fil.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  646732,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\fr.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1255599,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\gu.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  777593,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\he.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1330999,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\hi.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  600581,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\hr.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  646489,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\hu.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  535422,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\id.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  594371,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\it.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  719063,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ja.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1424332,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\kn.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  606589,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ko.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  652194,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\lt.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  651016,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\lv.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1479560,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ml.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1223735,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\mr.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  560048,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ms.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  543051,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\nb.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  562204,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\nl.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  627081,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\pl.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  587941,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\pt-BR.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  592511,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\pt-PT.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  612678,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ro.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1003077,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ru.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  632482,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\sk.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  607050,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\sl.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  929699,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\sr.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  547471,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\sv.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  576117,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\sw.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1475609,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ta.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1361935,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\te.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1144623,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\th.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  587129,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\tr.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1001189,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\uk.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  872334,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\ur.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  695768,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\vi.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  503346,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\zh-CN.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  500142,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\CEF3\\Win64\\128.4.13+ge76af7e+chromium-128.0.6613.138\\Resources\\locales\\zh-TW.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  2221984,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\DbgHelp\\dbghelp.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  2536368,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\MsQuic\\v220\\win64\\msquic.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  5431880,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\NVIDIA\\NVaftermath\\Win64\\GFSDK_Aftermath_Lib.x64.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  49152,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\Ogg\\Win64\\VS2015\\libogg_64.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  37888,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbisfile_64.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1714176,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\Vorbis\\Win64\\VS2015\\libvorbis_64.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  847440,
+        "Rel":  "Engine\\Binaries\\ThirdParty\\Windows\\XAudio2_9\\x64\\xaudio2_9redist.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  4618240,
+        "Rel":  "Engine\\Binaries\\Win64\\EpicWebHelper.exe"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  259568,
+        "Rel":  "Engine\\Content\\Renderer\\TessellationTable.bin"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  326,
+        "Rel":  "Engine\\Content\\Slate\\Cursor\\invisible.cur"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  40085776,
+        "Rel":  "Engine\\Plugins\\Marketplace\\FSR\\Source\\fidelityfx-sdk\\Kits\\FidelityFX\\signedbin\\amd_fidelityfx_framegeneration_dx12.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  26376,
+        "Rel":  "Engine\\Plugins\\Marketplace\\FSR\\Source\\fidelityfx-sdk\\Kits\\FidelityFX\\signedbin\\amd_fidelityfx_loader_dx12.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  28761864,
+        "Rel":  "Engine\\Plugins\\Marketplace\\FSR\\Source\\fidelityfx-sdk\\Kits\\FidelityFX\\signedbin\\amd_fidelityfx_upscaler_dx12.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  58830448,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\DLSS\\Binaries\\ThirdParty\\Win64\\nvngx_dlss.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  28593776,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\DLSS\\Binaries\\ThirdParty\\Win64\\nvngx_dlssd.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  3078256,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\nvngx_deepdvc.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  7499376,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\nvngx_dlssg.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  801408,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.common.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  373376,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.deepdvc.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  578176,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.dlss_g.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  647808,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.interposer.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  359552,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.pcl.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  381056,
+        "Rel":  "Engine\\Plugins\\SilverPalace\\StreamlineCore\\Binaries\\ThirdParty\\Win64\\sl.reflex.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  411504,
+        "Rel":  "Engine\\Plugins\\XeSS\\Binaries\\ThirdParty\\Win64\\libxell.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  77795704,
+        "Rel":  "Engine\\Plugins\\XeSS\\Binaries\\ThirdParty\\Win64\\libxess.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  156016,
+        "Rel":  "Engine\\Plugins\\XeSS\\Binaries\\ThirdParty\\Win64\\libxess_dx11.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  22955384,
+        "Rel":  "Engine\\Plugins\\XeSS\\Binaries\\ThirdParty\\Win64\\libxess_fg.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  25424536,
+        "Rel":  "Installer\\VC_redist.x64.exe"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  234,
+        "Rel":  "SDKGamedata\\Version\\game.conf.dat"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  4286840,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\OpenColorIO_2_3.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  49774968,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\OpenImageDenoise.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  6004696,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\PCGameSDK.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  4807168,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\PerfSight.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  222244728,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\SilverPalaceClient-Win64-Shipping.exe"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  33952736,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\SilverPalaceClient-Win64-ShippingBase.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  225656,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\tbb.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  305528,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\tbb12.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  67448,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\tbbmalloc.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  64372,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-Base.dat"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  4282536,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-BASE.sys"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  42061616,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-Base64.dll"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  1522864,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sys"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  1842864,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sys2"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1248352,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sys3"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  3780960,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sysa"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  3661856,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sysa2"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  3738808,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-CORE.sysa3"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  3493272,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-Service64.exe"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  1080040,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\AntiCheatExpert\\ACE-Setup64.exe"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  5639128,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\game_security_protection.exe"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  7322072,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\PCGamePlatform.exe"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  2133001,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\cef.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  654037,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\cef_100_percent.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  808292,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\cef_200_percent.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  1772827,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\cef_extensions.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  991248,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\chrome_elf.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  4368656,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\d3dcompiler_47.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  7015266,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\devtools_resources.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  10505952,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\icudtl.dat"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  118148624,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\libcef.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  386064,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\libEGL.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  7968784,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\libGLESv2.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  240472,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\snapshot_blob.bin"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  559000,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\v8_context_snapshot.bin"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  352926,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\am.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  355088,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ar.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  401521,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\bg.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  516903,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\bn.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  250093,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ca.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  254040,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\cs.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  228312,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\da.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  248889,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\de.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  442205,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\el.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  204836,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\en-GB.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  206531,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\en-US.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  245809,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\es-419.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  249919,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\es.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  222610,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\et.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  353040,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\fa.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  229769,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\fi.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  252933,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\fil.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  267633,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\fr.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  497075,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\gu.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  301333,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\he.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  510101,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\hi.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  241834,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\hr.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  263428,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\hu.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  221326,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\id.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  241201,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\it.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  299857,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ja.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  578424,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\kn.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  252196,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ko.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  258878,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\lt.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  257465,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\lv.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  617634,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ml.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  492853,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\mr.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  229260,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ms.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  225090,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\nb.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  235024,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\nl.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  251100,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\pl.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  242019,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\pt-BR.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  245314,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\pt-PT.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  250362,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ro.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  392556,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ru.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  257057,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\sk.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  243557,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\sl.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  377367,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\sr.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  227131,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\sv.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  232318,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\sw.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  587585,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\ta.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  555475,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\te.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  471760,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\th.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  241433,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\tr.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  394688,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\uk.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  279590,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\vi.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  208989,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\zh-CN.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  209140,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\locales\\zh-TW.pak"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  421392,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\swiftshader\\libEGL.dll"
+    },
+    {
+        "Status":  "BILI_ONLY",
+        "Length":  3791888,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\BLPlatform64\\BLWebbrowser\\swiftshader\\libGLESv2.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  5908408,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\D3D12\\D3D12Core.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  9525272,
+        "Rel":  "SilverPalace\\Binaries\\Win64\\D3D12\\d3d12SDKLayers.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  4647008,
+        "Rel":  "SilverPalace\\Content\\Paks\\global.ucas"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1055,
+        "Rel":  "SilverPalace\\Content\\Paks\\global.utoc"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  411202,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-BaseTableData-WindowsClient.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  64,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-BaseTableData-WindowsClient.ucas"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  249,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-BaseTableData-WindowsClient.utoc"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  150566000,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-Project-WindowsClient.pak"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  347901136,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-Project-WindowsClient.ucas"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  2155181,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0-Project-WindowsClient.utoc"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  18848934,
+        "Rel":  "SilverPalace\\Content\\Paks\\pakchunk0_ScriptRelease-WindowsClient.pak"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  16,
+        "Rel":  "SilverPalace\\Content\\Paks\\version.txt"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  126600,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\Ak3DAudioBedMixer.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  132232,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkAudioInput.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  151016,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkCompressor.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  137352,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkDelay.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  151016,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkExpander.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  160232,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkFlanger.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  133096,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkGain.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  172168,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkGuitarDistortion.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  236520,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkHarmonizer.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  198632,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkMatrixReverb.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  160744,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkParametricEQ.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  139912,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkPeakLimiter.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  167048,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkPitchShifter.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  134280,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkRecorder.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  387560,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkReflect.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  250856,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkRoomVerb.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  124392,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkSilenceGenerator.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  133096,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkSineTone.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  1864168,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkSoundEngineDLL.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  204424,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkSoundSeedAir.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  174568,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkStereoDelay.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  178664,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkSynthOne.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  244200,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkTimeStretch.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  154088,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkToneGen.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  157672,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\AkTremolo.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  2569704,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\Auro.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  582632,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\iZotope.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  260584,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\MasteringSuite.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  319976,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\McDSP.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  896488,
+        "Rel":  "SilverPalace\\Plugins\\WwiseSoundEngine\\ThirdParty\\x64_vc170\\Release\\bin\\WwiseProjectDatabase.dll"
+    },
+    {
+        "Status":  "SAME",
+        "Length":  51,
+        "Rel":  "SilverPalace\\Saved\\Env\\LaunchEnv.ini"
+    },
+    {
+        "Status":  "CHANGED",
+        "Length":  7,
+        "Rel":  "SilverPalace\\Saved\\Version\\Version.txt"
+    }
+]

@@ -1,0 +1,44 @@
+﻿WINDOW 白银之城 · 渠道转换器 rect=417,133,1086,813
+
+Type Name                                                                         X   Y    W   H   Off Enabled
+---- ----                                                                         -   -    -   -   --- -------
+Pane 白银之城 · 渠道转换器                                                               450 174  620  48 False    True
+Pane PC版 · 本地离线切换                                                              1284 184  186  30 False    True
+Pane 官服 ⇄ B服  ·  同一座城，两种登录入口                                                    454 224  720  26 False    True
+Pane                                                                            452 253 1016   1 False    True
+Pane                                                                            452 263 1016  76 False    True
+Pane 游戏安装目录                                                                     474 271  300  18 False    True
+Pane 重新检测                                                                      1328 281  120  40 False    True
+Pane F:\SilverPalaceGames\Silver Palace                                         474 293  820  28 False    True
+Pane 选择目标渠道                                                                     452 344  220  20 False    True
+Pane                                                                            452 366  497 201 False    True
+Pane                                                                            971 366  497 201 False    True
+Pane 官                                                                          850 374   78  68 False    True
+Pane B                                                                         1369 374   78  68 False    True
+Pane 官服                                                                         476 381  260  38 False    True
+Pane B 服                                                                        995 381  260  38 False    True
+Pane 当前渠道                                                                       552 390   82  24 False    True
+Pane 乐元素官方账号登录                                                                  476 419  350  24 False    True
+Pane 哔哩哔哩账号登录                                                                   995 419  350  24 False    True
+Pane 使用官方通行证进入游戏。由乐元素官方 PC 启动器负责更新与登录。                                          476 447  430  42 False    True
+Pane 使用 B 站账号进入同一游戏世界。首次切换会部署内置的官方 B 服登录器。                                      995 447  430  42 False    True
+Pane 渠道快照 · 19 个文件 · 已就绪                                                        476 498  445  22 False    True
+Pane 渠道快照 · 89 个文件 · 首次切换部署登录器                                                  995 498  445  22 False    True
+Pane 当前已是官服                                                                     476 523  449  38 False   False
+Pane 切换到 B 服                                                                    995 523  449  38 False    True
+Pane 切换完成后启动对应登录器                                                               452 579  184  23 False    True
+Pane 切换前自动保存当前渠道快照 · 可一键回滚                                                     1010 579  458  24 False    True
+Pane 当前渠道：官服 · 准备就绪                                                             452 611  900  22 False    True
+Pane 0%                                                                        1396 611   72  22 False    True
+Pane                                                                            452 639 1016  10 False    True
+Pane                                                                            452 659 1016 154 False    True
+Pane [15:30:35] 《白银之城》PC 版渠道转换器已就绪。 \\n [15:30:35] B 服登录器尚未部署；首次切换到 B 服时会自动完成。  453 660 1014 152 False    True
+Pane 启动官服登录器                                                                    452 825  180  42 False    True
+Pane 回滚上次切换                                                                     640 825  190  42 False   False
+Pane 打开快照目录                                                                     838 825  156  42 False    True
+Pane 核对当前渠道                                                                    1002 825  156  42 False    True
+Pane 官 B 同服，账号不互通  ·  本工具只切换渠道文件，不迁移或修改账号与存档                                    452 881 1016  22 False    True
+Pane 请先完全退出游戏与启动器，再执行切换。切换前会自动备份当前渠道快照；首次使用 B 服会部署随工具附带的官方 B 服登录器。              452 904 1016  22 False    True
+
+
+

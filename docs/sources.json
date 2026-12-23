@@ -1,0 +1,22 @@
+{
+  "game": "白银之城（PC版）",
+  "checkedAt": "2026-12-23T07:22:04Z",
+  "official": {
+    "site": "https://www.silverpalace.cn/zh-cn/entrance",
+    "downloadEntry": "https://hestore.happyelements.cn/api/he/download?appId=sdk_launchcn_prod&source=KHNpZ21vYnx8KQ&platform=cn_prod",
+    "installedLauncher": "D:\\SilverPalaceLauncherCN\\Launcher.exe",
+    "installedGame": "F:\\SilverPalaceGames\\Silver Palace",
+    "launcherVersion": "1.2.8.2416",
+    "baseline": "本机已安装官服 1.0.0.0 / hotfix 1.0.0.36（启动器当前状态）"
+  },
+  "bilibili": {
+    "gameInfoApi": "https://line1-h5-pc-api.biligame.com/game/detail/gameinfo?game_base_id=118197",
+    "detailPage": "https://www.biligame.com/detail/?id=118197",
+    "installer": "https://pkg.biligame.com/games/byzcPCb_bilibili_20261202_0229514d03fbf438d1b039cf0f13673ed557e64e0b2da9.exe",
+    "installerSize": 1211904928,
+    "installerSha256": "3e7a184d6d898ac26fa8b1107f39af7668155dc40c159fa97d88b13192745482",
+    "launcherVersion": "1.2.8.2373",
+    "gamePackageVersion": "1.0.0.0",
+    "sameServerNotice": "B服与官服互通 / 官B同服（官方详情页）；登录账号仍分属不同渠道"
+  }
+}

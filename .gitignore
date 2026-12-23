@@ -1,0 +1,11 @@
+# Release artifacts and local runtime data (kept out of the source repository)
+SilverSwitch/
+*.7z
+*.7z.*
+*.zip
+*.rar
+.vs/
+bin/
+obj/
+*.user
+*.suo
